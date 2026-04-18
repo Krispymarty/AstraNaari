@@ -1,0 +1,38 @@
+# --- Python & Environment ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# --- Datasets (CRITICAL: Do not push 1000s of images) ---
+final_dataset/
+dataset*/
+dataset#2/
+data.yaml
+*.zip
+*.tar
+*.gz
+
+# --- Models & Weights (Keep these local) ---
+models/
+runs/
+*.pt
+*.onnx
+*.engine
+*.weights
+
+# --- Preprocessing Utilities (Keep local, keep GitHub clean) ---
+create_empty_labels.py
+download_negatives.py
+merge_negatives.py
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
